@@ -47,5 +47,5 @@ par vraie date de prise de vue, sans perte, sans mélange de dates et sans doubl
 - [x] **Étape 1 :** Initialisation Tauri v2 + React/TS/Tailwind + icônes `src-tauri/icons/`.
 - [x] **Étape 2 :** Moteur de tri Rust complet + suite de tests unitaires `cargo test`.
 - [x] **Étape 3 :** Interface utilisateur React complète (thèmes, langues, aperçu arborescence, logs filtrables).
-- [ ] **Étape 4 :** Validation bout-en-bout sur `/tmp/picsorter_test` + captures d'écran headless dans `docs/screenshots/`.
+- [x] **Étape 4 :** Validation bout-en-bout sur `/tmp/picsorter_test` + captures d'écran headless dans `docs/screenshots/`.
 - [ ] **Étape 5 :** Workflow GitHub Actions `.github/workflows/release.yml` + `README.md` complet + vérification finale.

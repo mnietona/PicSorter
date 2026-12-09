@@ -519,8 +519,9 @@ fn plan(items: &mut [Item], opts: &SortOptions, dst: &Path) {
     // Ordre stable : par date puis chemin, pour que les rafales reçoivent _1, _2… dans l'ordre.
     let mut order: Vec<usize> = (0..items.len()).collect();
     order.sort_by(|&a, &b| {
-        let ka = (items[a].date.map(|d| d.dt), &items[a].path);
-        let kb = (items[b].date.map(|d| d.dt), &items[b].path);
+        let name_len = |i: usize| items[i].path.file_name().map_or(0, |n| n.len());
+        let ka = (items[a].date.map(|d| d.dt), name_len(a), &items[a].path);
+        let kb = (items[b].date.map(|d| d.dt), name_len(b), &items[b].path);
         ka.cmp(&kb)
     });
     for i in order {

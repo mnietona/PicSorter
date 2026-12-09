@@ -76,6 +76,14 @@ fn make_fixtures(dir: &std::path::Path) {
         br#"{"title":"IMG_1234.png","photoTakenTime":{"timestamp":"1563200000"}}"#.to_vec(),
     );
     w("Takeout/Google Photos/Photos from 2019/IMG_1234-modifié.png", png(122_000, 12));
+    w(
+        "Takeout/Google Photos/Photos from 2019/Screenshot_Capture_ecran_application_tres_longue.png",
+        png(110_000, 17),
+    );
+    w(
+        "Takeout/Google Photos/Photos from 2019/Screenshot_Capture_ecran_application_tres_lo.json",
+        br#"{"photoTakenTime":{"timestamp":"1546300800"},"creationTime":{"timestamp":"1700000000"}}"#.to_vec(),
+    );
     w("Divers/scan_famille.jpg", jpeg_with_exif(None, 95_000, 13));
     w("Divers/fichier_sans_extension", jpeg_with_exif(Some("2016:05:21 11:11:11"), 85_000, 14));
     w("Divers/Été à Nîmes ✨.jpg", jpeg_with_exif(Some("2018:07:14 21:30:00"), 99_000, 15));

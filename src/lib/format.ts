@@ -11,6 +11,7 @@ export function formatBytes(b: number, lang: "fr" | "en"): string {
 
 export function formatDuration(ms: number): string {
   if (!Number.isFinite(ms) || ms < 0) return "—";
+  if (ms < 1000) return "< 1 s";
   const s = Math.round(ms / 1000);
   if (s < 60) return `${s} s`;
   const m = Math.floor(s / 60);
